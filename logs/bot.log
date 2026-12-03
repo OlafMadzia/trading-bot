@@ -107,3 +107,5 @@ RuntimeError: GET /equity/orders -> 401:
 2026-12-02 06:00:16  ORDER SELL XMWXl_EQ qty=-0.592 -> NEW
 2026-12-02 06:04:57  ORDER BUY IBTSl_EQ qty=0.014 -> NEW
 2026-12-02 06:06:39  Equity £97.52  bot -2.35%  vs S&P 500 -1.27%
+2026-12-03 10:29:09  No new signal; holding (Momentum top-5)
+2026-12-03 10:29:16  Equity £97.16  bot -2.71%  vs S&P 500 -1.49%
