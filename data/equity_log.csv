@@ -27,3 +27,4 @@ date,equity_gbp,bot_return_pct,spy_return_pct,spy_equity_gbp,holdings,strategy
 2026-12-02,97.52,-2.35,-1.27,98.61,SPY:19.41;QQQ:18.56;DBC:18.19;IWM:19.84;EFA:20.01,Momentum top-5
 2026-12-03,97.16,-2.71,-1.49,98.38,SPY:19.38;SHY:1.36,Momentum top-5
 2026-12-04,97.03,-2.84,-2.09,97.78,SPY:19.25;SHY:1.36,Momentum top-5
+2026-12-07,96.75,-3.12,-3.5,96.38,SPY:18.97;SHY:1.36,Momentum top-5
