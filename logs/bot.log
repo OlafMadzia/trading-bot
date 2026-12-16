@@ -125,3 +125,5 @@ RuntimeError: GET /equity/orders -> 401:
 2026-12-15 05:27:24  Equity £96.58  bot -3.29%  vs S&P 500 -4.47%
 2026-12-16 03:50:43  No new signal; holding (Momentum top-5)
 2026-12-16 03:50:50  Equity £96.31  bot -3.56%  vs S&P 500 -5.82%
+2026-12-16 19:03:11  No new signal; holding (Momentum top-5)
+2026-12-16 19:03:18  Equity £96.33  bot -3.54%  vs S&P 500 -5.78%
