@@ -149,3 +149,12 @@ RuntimeError: GET /equity/orders -> 401:
 2026-12-30 18:12:33  Equity £97.53  bot -2.34%  vs S&P 500 +0.34%
 2026-12-31 16:37:18  No new signal; holding (Momentum top-5)
 2026-12-31 16:37:26  Equity £97.39  bot -2.48%  vs S&P 500 -0.42%
+2027-01-01 16:51:17  New month-end signal 2026-12-31 -> learning + league + rebalance
+2027-01-01 16:51:28  Cost learning: 12 fills, observed 0.213%/trade -> using 0.205%
+2027-01-01 16:51:42  League (last 10y, Sharpe): Momentum top-5 0.99; Vol-scaled momentum top-5 0.98; SPY vol-target 0.92; Meta-learner (gentle Hedge) 0.91; ML gradient boosting top-5 0.86
+2027-01-01 16:51:42  Champion stays 'Momentum top-5' (no challenger beat it by more than luck)
+2027-01-01 16:51:42  Targets (Momentum top-5): SHY 80%, VNQ 20%
+2027-01-01 16:51:49  ORDER SELL VUSAl_EQ qty=-0.18 -> NEW
+2027-01-01 16:54:58  ORDER BUY IUSPl_EQ qty=0.608 -> NEW
+2027-01-01 16:56:34  ORDER BUY IBTSl_EQ qty=0.562 -> NEW
+2027-01-01 16:58:16  Equity £97.38  bot -2.49%  vs S&P 500 -0.42%
